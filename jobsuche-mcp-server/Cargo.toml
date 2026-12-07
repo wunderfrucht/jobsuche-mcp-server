@@ -34,4 +34,4 @@ schemars = "1.0"
 jobsuche = { version = "0.3.0", features = ["async"] }
 
 [dev-dependencies]
-serial_test = "3.2"
+serial_test = "4.0"
